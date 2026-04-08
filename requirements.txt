@@ -1,0 +1,10 @@
+fastapi
+google-adk
+uvicorn
+sqlalchemy
+psycopg2-binary
+vertexai
+google-api-python-client
+google-auth
+pydantic
+python-dotenv
